@@ -62,8 +62,8 @@ The schedule is now a single expression ticking every fifteen minutes. The handl
 | :--- | :--- |
 | 00:00 | Zettel roll-up — every live `Inbox/` file dated before today, verbatim, added to its week's entry (Sat–Fri) in `Journal/Weekly Review.md` under **Zettels** and **Todos**, above **Ask yourself** (what's noise? what's for you? what's logistics?), with day and time as a small label on each item; the entry builds up night by night and existing lines are never rewritten. Then moved to `Inbox/archive/` (no model call). Saturday's run completes the week and posts the notice to `#learning` |
 | 05:30 | Value reminder — the `Value goal` from the latest weekly reflection, verbatim, to `#learning`. One GitHub read, no model call; silent if the latest reflection has none |
-| 19:00 | Gratitude nudge |
-| 19:30 Sun | Weekly reflection nudge |
+| 17:30 Sun | Weekly reflection nudge |
+| 20:00 | Gratitude nudge |
 
 Almost all of the ninety-six daily ticks match nothing and return immediately.
 
